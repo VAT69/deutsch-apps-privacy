@@ -26,9 +26,78 @@
     }
     hr { border: none; border-top: 1px solid #E5E7EB; margin: 32px 0; }
     code { background: #E8F5E9; color: #1B5E20; padding: 2px 6px; border-radius: 4px; font-size: 14px; }
+    .studio-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      background: #FFFFFF;
+      border: 1px solid #E5E7EB;
+      border-radius: 14px;
+      padding: 12px 18px;
+      margin-bottom: 24px;
+    }
+    .studio-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 15px;
+      color: #0F172A;
+      text-decoration: none;
+    }
+    .studio-mark {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: linear-gradient(135deg, #1B5E20, #0F766E);
+      color: #FFFFFF;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+    }
+    .studio-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .studio-links a {
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #475569;
+      text-decoration: none;
+    }
+    .studio-links a:hover {
+      background: #F1F5F9;
+      color: #0F172A;
+    }
+    .studio-links a.active {
+      background: #E8F5E9;
+      color: #1B5E20;
+      font-weight: 600;
+    }
   </style>
 </head>
 <body>
+  <nav class="studio-nav" aria-label="Studio navigation">
+    <a class="studio-brand" href="https://vat69.github.io/">
+      <span class="studio-mark">VL</span>
+      <span>Vadims Language Studio</span>
+    </a>
+    <div class="studio-links">
+      <a href="https://vat69.github.io/">Studio Home</a>
+      <a href="https://vat69.github.io/support.html">Support</a>
+      <a href="https://vat69.github.io/terms.html">Terms</a>
+      <a href="https://vat69.github.io/deutsch-apps-privacy/" class="active">Privacy</a>
+    </div>
+  </nav>
+
   <div class="card">
     <h1>Datenschutzerklärung</h1>
     <div class="meta">Stand: Dezember 2026 · Gilt für: <strong>Deutsch Start</strong> (<code>com.vadims.deutschstart</code>), <strong>English Start</strong> (<code>com.vadims.englishstart</code>), <strong>Français Start</strong> (<code>com.vadims.francaisstart</code>), <strong>Español Start</strong> (<code>com.vadims.espanolstart</code>), <strong>Svenska Start</strong> (<code>com.vadims.svenskastart</code>), <strong>Svenska Pro</strong> (<code>com.vadims.svenskapro</code>), <strong>Svenska Dialoger</strong> (<code>com.vadims.svenskadialoger</code>), <strong>Svenska Plus</strong> (<code>com.vadims.svenskaplus</code>), <strong>Svenska Grammatik</strong> (<code>com.vadims.svenskagrammatik</code>), <strong>Suomi Start</strong> (<code>com.vadims.suomistart</code>), <strong>Suomi Plus</strong> (<code>com.vadims.suomiplus</code>), <strong>Italiano Start</strong> (<code>com.vadims.italianostart</code>), <strong>Deutsch Plus</strong> (<code>com.vadims.deutschplus</code>), <strong>English Plus</strong> (<code>com.vadims.englishplus</code>), <strong>Deutsch Pro</strong> (<code>com.vadims.deutschpro</code>), <strong>Deutsch Dialoge</strong> (<code>com.vadims.deutschdialoge</code>), <strong>Deutsch Grammatik</strong> (<code>com.vadims.deutschgrammatik</code>), <strong>Deutsch Beruf</strong> (<code>com.vadims.deutschberuf</code>), <strong>Einbürgerungstest Deutschland</strong> (<code>com.vadims.einbuergerungstest</code>), <strong>Deutsch Prüfung A1–B1</strong> (<code>com.vadims.deutschpruefung</code>), <strong>Führerschein Theorie B</strong> (<code>com.vadims.fuehrerscheintheorie</code>), <strong>English Pro</strong> (<code>com.vadims.englishpro</code>), <strong>English Dialogues</strong> (<code>com.vadims.englishdialogues</code>), <strong>English Grammar</strong> (<code>com.vadims.englishgrammar</code>), <strong>Buchstaben</strong> (<code>com.vadims.buchstaben</code>), <strong>Français Plus</strong> (<code>com.vadims.francaisplus</code>), <strong>Français Dialogues</strong> (<code>com.vadims.francaisdialogues</code>), <strong>Français Pro</strong> (<code>com.vadims.francaispro</code>), <strong>Français Grammaire</strong> (<code>com.vadims.francaisgrammaire</code>), <strong>Suomi Pro</strong> (<code>com.vadims.suomipro</code>), <strong>Suomi Dialogit</strong> (<code>com.vadims.suomidialogit</code>), <strong>Suomi Kielioppi</strong> (<code>com.vadims.suomikielioppi</code>) und <strong>Zahlen</strong> (<code>com.vadims.zahlen</code>)</div>
